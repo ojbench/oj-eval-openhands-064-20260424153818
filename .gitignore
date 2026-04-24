@@ -12,4 +12,6 @@ code
 .DS_Store
 .vscode/
 .idea/
+*.log
+submission_ids.log
 
